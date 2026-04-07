@@ -97,13 +97,6 @@ export default function HomePage() {
             <span className="top-bar-title">Documents {isHydrated ? '✅' : '⏳'}</span>
           </div>
           <div style={{ display: 'flex', gap: 8 }}>
-            <button
-              className="btn btn-ghost btn-sm"
-              onClick={() => alert('JS is working on this device!')}
-              style={{ padding: '4px 8px', fontSize: '10px' }}
-            >
-              Test JS
-            </button>
             <button className="btn btn-primary" onClick={() => setShowPicker(true)}>
               ＋ New Document
             </button>
