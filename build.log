@@ -1,0 +1,84 @@
+﻿
+> docgen-web@0.1.0 build
+> next build
+
+node.exe : ΓÜá 
+Warning: Next.js 
+inferred your 
+workspace root, but it 
+may not be correct.
+At C:\Program Files\nod
+ejs\npm.ps1:29 char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (ΓÜá Warning:    
+ Ne...not be correc    
+t.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+ We detected multiple 
+lockfiles and selected 
+the directory of C:\Use
+rs\ahmed\package-lock.j
+son as the root 
+directory.
+ To silence this 
+warning, set 
+`turbopack.root` in 
+your Next.js config, 
+or consider removing 
+one of the lockfiles 
+if it's not needed.
+   See https://nextjs.o
+rg/docs/app/api-referen
+ce/config/next-config-j
+s/turbopack#root-direct
+ory for more 
+information.
+ Detected additional 
+lockfiles: 
+   * C:\Users\ahmed\Des
+ktop\docgenapp\docgen-w
+eb\package-lock.json
+
+Γû▓ Next.js 16.2.2 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 7.0s
+  Running TypeScript ...
+  Finished TypeScript in 240ms ...
+  Collecting page data using 5 workers ...
+  Generating static pages using 5 workers (0/8) ...
+Error occurred 
+prerendering page 
+"/bulk". Read more: htt
+ps://nextjs.org/docs/me
+ssages/prerender-error
+ReferenceError: 
+sidebarOpen is not 
+defined
+    at <unknown> (C:\Us
+ers\ahmed\Desktop\docge
+napp\docgen-web\.next\s
+erver\chunks\ssr\Deskto
+p_docgenapp_docgen-web_
+app_bulk_page_0y.kjjc.j
+s:29:1096) {
+  digest: '3910262642'
+}
+Export encountered an 
+error on /bulk/page: 
+/bulk, exiting the 
+build.
+Γ¿» Next.js build 
+worker exited with 
+code: 1 and signal: 
+null
